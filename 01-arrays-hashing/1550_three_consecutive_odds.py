@@ -22,3 +22,4 @@ if __name__ == "__main__":
     print(Solution().threeConsecutiveOdds([2, 6, 4, 1]))  # False
     print(Solution().threeConsecutiveOdds([1, 2, 34, 3, 4, 5, 7, 23, 12]))  # True
     print(Solution().threeConsecutiveOdds([1, 2, 1, 2, 1]))  # False
+# Redo 2026-12-03: re-solved from scratch (else attached to the wrong if; checked even instead of odd).
