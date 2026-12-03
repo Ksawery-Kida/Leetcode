@@ -20,3 +20,4 @@ class Solution:
 if __name__ == "__main__":
     print(Solution().smallerNumbersThanCurrent([8, 1, 2, 2, 3]))  # [4, 0, 1, 1, 3]
     print(Solution().smallerNumbersThanCurrent([7, 7, 7, 7]))  # [0, 0, 0, 0]
+# Redo 2026-12-03: re-solved from scratch, first try (nested loop, count per number).
