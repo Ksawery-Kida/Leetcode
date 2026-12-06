@@ -66,3 +66,5 @@ def build(values):
 if __name__ == "__main__":
     print(Solution().binaryTreePaths(build([1, 2, 3, None, 5])))  # ['1->2->5', '1->3']
     print(Solution().binaryTreePaths(build([1])))  # ['1']
+# Redo 2026-12-06: re-solved from scratch. Mistakes hit: if path (inverted empty check),
+# self.result = str instead of [], helper without self, str.path instead of path + "->" + str(val).
