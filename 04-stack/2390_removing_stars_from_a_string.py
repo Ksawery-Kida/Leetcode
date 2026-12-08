@@ -21,3 +21,4 @@ class Solution:
 if __name__ == "__main__":
     print(Solution().removeStars("leet**cod*e"))  # "lecoe"
     print(Solution().removeStars("erase*****"))  # ""
+# Redo 2026-12-08: re-solved from scratch, first try.
