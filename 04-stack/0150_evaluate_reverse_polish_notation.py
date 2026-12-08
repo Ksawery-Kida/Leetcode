@@ -27,3 +27,6 @@ if __name__ == "__main__":
     print(Solution().evalRPN(["2", "1", "+", "3", "*"]))  # 9
     print(Solution().evalRPN(["4", "13", "5", "/", "+"]))  # 6
     print(Solution().evalRPN(["10", "6", "9", "3", "+", "-11", "*", "/", "*", "17", "+", "5", "+"]))  # 22
+# Redo 2026-12-08: re-solved from scratch (pop(-2) op pop(-1) keeps the order). Mistakes hit:
+# `if stack:` guard blocked the first push; int() on operands instead of the result;
+# // floors negatives (-7 // 2 = -4) -> int(a / b) truncates toward zero.
