@@ -69,3 +69,5 @@ if __name__ == "__main__":
     print(to_list(Solution().invertTree(build([4, 2, 7, 1, 3, 6, 9]))))  # [4, 7, 2, 9, 6, 3, 1]
     print(to_list(Solution().invertTree(build([2, 1, 3]))))  # [2, 3, 1]
     print(to_list(Solution().invertTree(build([]))))  # []
+# Redo 2026-12-11: re-solved from scratch. Mistakes hit: root.left = root.right (old, not inverted,
+# child + overwrites it); left = right (only swaps local names, tree unchanged).
