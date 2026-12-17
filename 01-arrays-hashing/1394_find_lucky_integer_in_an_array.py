@@ -24,3 +24,6 @@ if __name__ == "__main__":
     print(Solution().findLucky([2, 2, 3, 4]))  # 2
     print(Solution().findLucky([1, 2, 2, 3, 3, 3]))  # 3
     print(Solution().findLucky([2, 2, 2, 3, 3]))  # -1
+# Redo 2026-12-17: re-solved from scratch (lucky numbers into a list, max at the end, -1 if empty).
+# Mistakes hit: `if x in arr` instead of `in count`; return inside the loop; result = x keeps
+# the last lucky number, not the largest; max([]) crashes when there is none.
