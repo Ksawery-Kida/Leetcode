@@ -4,7 +4,7 @@ My LeetCode solutions in Python, grouped by pattern.
 
 **Goal (Dec 31, 2026):** 300 problems · NeetCode 150 completed · 1700+ contest rating
 
-**Solved:** 118 / 300
+**Solved:** 119 / 300
 
 ## Structure
 
@@ -120,6 +120,7 @@ New problems start from [`_template.py`](_template.py).
 | 1302 | [Deepest Leaves Sum](07-trees/1302_deepest_leaves_sum.py) | Medium | BFS by level (last level) | O(n) | O(w) |
 | 1161 | [Maximum Level Sum of a Binary Tree](07-trees/1161_maximum_level_sum_of_a_binary_tree.py) | Medium | BFS by level + track best | O(n) | O(w) |
 | 128 | [Longest Consecutive Sequence](01-arrays-hashing/0128_longest_consecutive_sequence.py) | Medium | Sort + running streak | O(n log n) | O(n) |
+| 36 | [Valid Sudoku](01-arrays-hashing/0036_valid_sudoku.py) | Medium | Hash sets per row / column / 3x3 box | O(1) | O(1) |
 | 1295 | [Find Numbers with Even Number of Digits](01-arrays-hashing/1295_find_numbers_with_even_number_of_digits.py) | Easy | Array (counter) | O(n·d) | O(d) |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](01-arrays-hashing/1365_how_many_numbers_are_smaller_than_the_current_number.py) | Easy | Brute force (nested loops) | O(n²) | O(n) |
 | 232 | [Implement Queue using Stacks](04-stack/0232_implement_queue_using_stacks.py) | Easy | Stack (two stacks) | O(1) amortized | O(n) |
