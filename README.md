@@ -2,8 +2,6 @@
 
 My LeetCode solutions in Python, grouped by pattern.
 
-**Goal (Dec 31, 2026):** 300 problems · NeetCode 150 completed · 1700+ contest rating
-
 **Solved:** 120 / 300
 
 ## Structure
